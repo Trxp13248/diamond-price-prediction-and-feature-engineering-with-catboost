@@ -1,4 +1,4 @@
-# Diamond Price Prediction with CatBoost
+# Diamond Price Prediction and Feature Engineering with CatBoost
 
 This notebook predicts diamond prices from carat, cut, color, clarity, and physical dimensions. It combines each predicted price with three calculated attributes in a submission CSV.
 
